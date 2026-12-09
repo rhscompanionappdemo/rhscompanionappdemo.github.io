@@ -66,3 +66,10 @@ Optional accessory `grades` uses unique grade values from 8 through 12; omit it
 for all grades. Accessories follow the profile grade and “Show other grades” preference,
 including showing events when the profile grade is unknown. Embedded rows retain
 their own eligibility; hiding a grade label does not change eligibility.
+
+
+Revision 9 adds the November 10 Remembrance Day schedule and notice. All revision 8 schedule overrides and cruise details are preserved.
+Source: https://rhs.sd38.bc.ca/news/2026/11/remembrance-day-ceremonies-november-10-2026
+
+Revision 10 adds the December 9–10 parent-teacher conference bell schedule and preserves every revision 9 override. December 11 remains on its regular schedule.
+Source: https://rhs.sd38.bc.ca/news/2026/12/early-dismissal-schedule-dec-9-10

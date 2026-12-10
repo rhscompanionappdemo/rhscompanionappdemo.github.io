@@ -73,3 +73,6 @@ Source: https://rhs.sd38.bc.ca/news/2026/11/remembrance-day-ceremonies-november-
 
 Revision 10 adds the December 9–10 parent-teacher conference bell schedule and preserves every revision 9 override. December 11 remains on its regular schedule.
 Source: https://rhs.sd38.bc.ca/news/2026/12/early-dismissal-schedule-dec-9-10
+
+Revision 11 uses explicit block IDs for the December 9–10 conference schedule, preserving all earlier applicable overrides.
+Source: https://rhs.sd38.bc.ca/news/2026/12/early-dismissal-schedule-dec-9-10

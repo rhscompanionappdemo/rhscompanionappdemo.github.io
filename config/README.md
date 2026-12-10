@@ -76,3 +76,6 @@ Source: https://rhs.sd38.bc.ca/news/2026/12/early-dismissal-schedule-dec-9-10
 
 Revision 11 uses explicit block IDs for the December 9–10 conference schedule, preserving all earlier applicable overrides.
 Source: https://rhs.sd38.bc.ca/news/2026/12/early-dismissal-schedule-dec-9-10
+
+Revision 12 serves a cleaned RHS calendar feed with duplicate school-day entries removed and points the calendar override at that feed. Other calendar events are retained. The feed snapshot was generated from the official RHS calendar on December 10, 2026.
+Source: https://rhs.sd38.bc.ca/calendar-feed.ics
